@@ -1,0 +1,45 @@
+1.Initialize a Git repository
+---- git init
+
+2.Add files to staging
+---- git add .
+
+3.Commit changes with a message
+---- git commit -m "First commit in project files"
+
+4.Create a branch feature-login
+---- git branch feature-login
+
+5.Make a small change in app.js and commit in the branch
+---- git checkout feature-login
+    Make changes in  app.js
+    git add app.js
+    git commit -m "Made changes in app.js"
+
+6.Switch back to main
+---- git checkout main
+
+7.Change style.css and commit
+---- Make changes in style.css
+    git add style.css
+    git commit -m "Updated style.css"
+
+8.Merge feature-login into main
+---- git merge feature-login
+
+9.Handle merge conflicts
+---- # Open conflicted files, manually fix them
+    git add .
+    git commit -m "Resolved merge conflicts"
+
+10.Use git diff to view changes
+---- git diff
+
+11.Undo changes using git reset and git checkout
+---- git reset
+     git checkout -- <filename>
+
+12.Tag the latest commit as v1.0
+---- git add .
+     git commit  -m "Final Version v1.0."
+     git tag v1.0
